@@ -1,0 +1,49 @@
+body{
+    background-color:rgb(255, 207, 95);
+}
+#dora
+{
+    height:450px;
+    width: 350px;
+    border: 2px solid black;
+    margin: 20px 20px 20px 50px;
+    display: inline-block;
+    background-color: lavender;
+    border-radius: 20px;
+}
+#o
+{
+    height:450px;
+    width: 350px;
+    border: 2px solid black;
+    margin:20px;
+    display: inline-block;
+    background-color: rgb(181, 229, 248);
+    border-radius: 20px;
+}
+#kity
+{
+    height:450px;
+    width: 350px;
+    border: 2px solid black;
+    margin:20px;
+    display: inline-block;
+    background-color: rosybrown;
+    border-radius: 20px;
+}
+.head
+{
+    margin-left: 20px;
+}
+.p{
+    margin-left: 20px;
+}
+.btn
+{
+    margin-left: 20px;
+    background-color: plum;
+    border-radius: 5px;
+    
+    height: 30px;
+    width:100px;
+}

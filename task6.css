@@ -1,0 +1,56 @@
+body {
+    background-color: rgb(218, 218, 218);
+}
+
+.parent {
+    height: 500px;
+    width: 350px;
+    border: 2px solid black;
+    margin: 20px 20px 20px 50px;
+    display: inline-block;
+    background-color: rgb(80, 125, 250);
+    border-radius: 20px;
+}
+
+.child1 {
+    border-radius: 20px;
+
+
+    height: 250px;
+    width: 350px;
+    background-color: rgb(80, 125, 250);
+}
+
+.child2 {
+    height: 250px;
+    width: 350px;
+    background-color: white;
+
+    border-radius: 0px 20px 20px 20px;
+}
+
+.para {
+    text-align: center;
+}
+
+.btn {
+    margin-left: 100px;
+ margin-top:20px;
+    background-color: rgb(75, 114, 255);
+    border-radius: 10px;
+    height: 40px;
+    width: 160px;
+    color: white;
+}
+
+.head {
+    text-align: center;
+    margin: 0px 0px 0px 0px;
+}
+
+.img {
+    margin-left: 70px;
+    margin-top: 20px;
+    border-radius: 50%;
+    border: 10px double white;
+}
