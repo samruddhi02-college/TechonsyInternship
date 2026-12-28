@@ -11,7 +11,7 @@ body {
 #d1{
     height: 80px;
     width: 1500px;
-    margin: auto;
+    margin: 10px;
     display: inline-block;
     background-color: rgba(0, 0, 0, 0.35);
 }
