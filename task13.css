@@ -1,0 +1,162 @@
+body {
+    background-image: url(universe.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.solar {
+    width: 800px;
+    height: 550px;
+    position: relative;
+    margin: auto;
+}
+
+
+.sun {
+    width: 80px;
+    height: 80px;
+    background: orange;
+    border-radius: 50%;
+    position: absolute;
+    top: 235px;
+    left: 360px;
+    display: flex;
+    align-items: center;
+}
+
+
+.orbit {
+    border: 1px solid white;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.orbit1 {
+    width: 150px;
+    height: 100px;
+}
+
+.orbit2 {
+    width: 250px;
+    height: 170px;
+}
+
+.orbit3 {
+    width: 400px;
+    height: 270px;
+}
+
+.orbit4 {
+    width: 650px;
+    height: 430px;
+}
+
+
+.planet {
+    position: absolute;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: white;
+    border: 1px solid white;
+}
+
+
+
+.mercury {
+    width: 45px;
+    height: 45px;
+    background: gray;
+    top: 220px;
+    left: 290px;
+}
+
+
+
+.venus {
+    width: 50px;
+    height: 50px;
+    background: orange;
+    top: 160px;
+    left: 330px;
+}
+
+
+.earth-orbit {
+    width: 250px;
+    height: 170px;
+    position: absolute;
+    top: 190px;
+    left: 275px;
+    animation: earth 8s linear infinite;
+}
+
+.earth {
+    width: 45px;
+    height: 45px;
+    background: blue;
+    top: 0;
+    left: 102px;
+}
+
+
+
+.mars {
+    width: 45px;
+    height: 45px;
+    background: red;
+    top: 350px;
+    left: 250px;
+}
+
+
+
+.jupiter {
+    width: 65px;
+    height: 65px;
+    background: brown;
+    top: 100px;
+    left: 650px;
+}
+
+
+.saturn {
+    width: 60px;
+    height: 60px;
+    background: goldenrod;
+    top: 350px;
+    left: 100px;
+}
+
+
+.uranus {
+    width: 55px;
+    height: 55px;
+    background: skyblue;
+    top: 250px;
+    left: 720px;
+}
+
+
+.neptune {
+    width: 55px;
+    height: 55px;
+    background: darkblue;
+    top: 450px;
+    left: 100px;
+}
+
+
+@keyframes earth {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
