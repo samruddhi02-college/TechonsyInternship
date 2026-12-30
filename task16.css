@@ -1,0 +1,156 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.parent {
+    width: 100%;
+    height: 90px;
+    background-color: white;
+}
+
+.navig {
+    width: 95%;
+    height: 90px;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: 1px solid lightgray;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#img {
+    width: 40px;
+    height: 40px;
+}
+
+#img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.logo-text h2 {
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+.logo-text p {
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: gray;
+}
+ul {
+    display: flex;
+    list-style: none;
+    width: 500px;
+    justify-content: space-around;
+    font-size: 13px;
+    font-weight: bold;
+    color: black;
+}
+.parent2 {
+    width: 95%;
+    height: 75vh;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 2fr 1fr;
+    gap: 15px;
+}
+
+.child {
+    position: relative;
+    color: white;
+}
+#box1 {
+    grid-column: 1 / 3;
+    grid-row: 1 / 3;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("ta16div1.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.content {
+    position: absolute;
+    top: 50%;
+    left: 12%;
+    transform: translateY(-50%);
+}
+.content h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+.content p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+button {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 10px 18px;
+    cursor: pointer;
+}
+#box2 {
+    background-image:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("women.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#box3 {
+    background-image:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("men.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+#box4 {
+    background-image:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("kids.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#box5 {
+    background-image:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("accessories.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.content2 {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    transform: translateY(-50%);
+}
+
+.content2 h2 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.content2 p {
+    font-size: 13px;
+    font-style: italic;
+}
