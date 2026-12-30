@@ -13,12 +13,11 @@ body {
     margin: 50px auto;
 }
 
-/* Sun */
 
 #B {
     height: 80px;
     width: 80px;
-    background-image: url("sun.jpg");
+    background-image: url("sun.jpeg");
     background-size: cover;
     background-position: center;
     border-radius: 50%;
@@ -42,13 +41,13 @@ body {
 #p1 {
     height: 22px;
     width: 22px;
-    background-image: url("mercury.jpg");
+    background-image: url("mercury.jpeg");
     background-size: cover;
     background-position: center;
     border-radius: 50%;
     position: absolute;
     top: 0;
-    left: 49px;
+    left: 80px;
 }
 
 /* Venus */
@@ -73,7 +72,7 @@ body {
     border-radius: 50%;
     position: absolute;
     top: 0;
-    left: 80px;
+    left: 130px;
 }
 
 /* Earth */
@@ -92,13 +91,13 @@ body {
 #p3 {
     height: 35px;
     width: 35px;
-    background-image: url("earch.jpg");
+    background-image: url("earth.jpeg");
     background-size: cover;
     background-position: center;
     border-radius: 50%;
     position: absolute;
     top: 0;
-    left: 118px;
+    left: 180px;
     animation: b 2s  infinite;
 }
 
@@ -143,13 +142,13 @@ body {
 #p4 {
     height: 28px;
     width: 28px;
-    background-image: url("mars.jpg");
+    background-image: url("mars.jpeg");
     background-size: cover;
     background-position: center;
     border-radius: 50%;
     position: absolute;
     top: 0;
-    left: 160px;
+    left: 230px;
 }
 
 /* Jupiter */
@@ -168,13 +167,13 @@ body {
 #p5 {
     height: 45px;
     width: 45px;
-    background-image: url("images.jpg");
+    background-image: url("jupiter.jpeg");
     background-size: cover;
     background-position: center;
     border-radius: 50%;
     position: absolute;
     top: 0;
-    left: 198px;
+    left: 300px;
 }
 
 /* Saturn */
@@ -193,13 +192,13 @@ body {
 #p6 {
     height: 42px;
     width: 42px;
-    background-image: url("saturn.jpg");
+    background-image: url("satrun.jpeg");
     background-size: cover;
     background-position: center;
     border-radius: 50%;
     position: absolute;
     top: 0;
-    left: 244px;
+    left: 350px;
 }
 
 /* Uranus */
@@ -224,7 +223,7 @@ body {
     border-radius: 50%;
     position: absolute;
     top: 0;
-    left: 293px;
+    left: 400px;
 }
 
 /* Neptune */
@@ -243,13 +242,13 @@ body {
 #p8 {
     height: 35px;
     width: 35px;
-    background-image: url("neptune.jpg");
+    background-image: url("neptune.jpeg");
     background-size: cover;
     background-position: center;
     border-radius: 50%;
     position: absolute;
     top: 0;
-    left: 328px;
+    left: 430px;
 }
 
 /* Planet revolution */
@@ -258,7 +257,18 @@ body {
     0% {
         transform: rotate(0deg);
     }
-
+    25%
+    {
+        transform: rotate(90deg);
+    }
+ 50%
+ {
+    transform: rotate(180deg);
+ }
+ 75%
+ {
+    transform: rotate(270deg);
+ }
     100% {
         transform: rotate(360deg);
     }
