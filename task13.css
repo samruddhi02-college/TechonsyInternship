@@ -1,162 +1,289 @@
 body {
-    background-image: url(universe.jpg);
-    background-repeat: no-repeat;
+    background-image: url("milkyway.webp");
     background-size: cover;
+    background-position: center;
 }
 
-.solar {
-    width: 800px;
-    height: 550px;
+/* Main container */
+
+#A {
+    height: 700px;
+    width: 700px;
     position: relative;
-    margin: auto;
+    margin: 50px auto;
 }
 
+/* Sun */
 
-.sun {
-    width: 80px;
+#B {
     height: 80px;
-    background: orange;
+    width: 80px;
+    background-image: url("sun.jpg");
+    background-size: cover;
+    background-position: center;
     border-radius: 50%;
     position: absolute;
-    top: 235px;
-    left: 360px;
-    display: flex;
-    align-items: center;
+    top: 310px;
+    left: 310px;
 }
 
+/* Mercury */
 
-.orbit {
+#C {
+    height: 120px;
+    width: 120px;
     border: 1px solid white;
     border-radius: 50%;
     position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-}
-
-.orbit1 {
-    width: 150px;
-    height: 100px;
-}
-
-.orbit2 {
-    width: 250px;
-    height: 170px;
-}
-
-.orbit3 {
-    width: 400px;
-    height: 270px;
-}
-
-.orbit4 {
-    width: 650px;
-    height: 430px;
-}
-
-
-.planet {
-    position: absolute;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    text-align: center;
-    color: white;
-    border: 1px solid white;
-}
-
-
-
-.mercury {
-    width: 45px;
-    height: 45px;
-    background: gray;
-    top: 220px;
+    top: 290px;
     left: 290px;
+    animation: a 5s infinite;
 }
-
-
-
-.venus {
-    width: 50px;
-    height: 50px;
-    background: orange;
-    top: 160px;
-    left: 330px;
-}
-
-
-.earth-orbit {
-    width: 250px;
-    height: 170px;
+#p1 {
+    height: 22px;
+    width: 22px;
+    background-image: url("mercury.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
     position: absolute;
-    top: 190px;
-    left: 275px;
-    animation: earth 8s linear infinite;
-}
-
-.earth {
-    width: 45px;
-    height: 45px;
-    background: blue;
     top: 0;
-    left: 102px;
+    left: 49px;
+}
+
+/* Venus */
+
+#D {
+    height: 190px;
+    width: 190px;
+    border: 1px solid;
+    border-radius: 50%;
+    position: absolute;
+    top: 255px;
+    left: 255px;
+    animation: a 8s  infinite;
+}
+
+#p2 {
+    height: 28px;
+    width: 28px;
+    background-image: url("venus.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 80px;
+}
+
+/* Earth */
+
+#E {
+    height: 270px;
+    width: 270px;
+    border: 1px solid white;
+    border-radius: 50%;
+    position: absolute;
+    top: 215px;
+    left: 215px;
+    animation: a 12s linear infinite;
+}
+
+#p3 {
+    height: 35px;
+    width: 35px;
+    background-image: url("earch.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 118px;
+    animation: b 2s  infinite;
 }
 
 
 
-.mars {
-    width: 45px;
+/* Moon */
+
+#moon-orbit {
+    height: 48px;
+    width: 48px;
+    border: 1px solid white;
+    border-radius: 50%;
+    position: absolute;
+    top: -7px;
+    left: -7px;
+    animation: c 3s  infinite;
+}
+
+#moon {
+    height: 8px;
+    width: 8px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: -4px;
+    left: 19px;
+}
+
+/* Mars */
+
+#F {
+    height: 350px;
+    width: 350px;
+    border: 1px solid white;
+    border-radius: 50%;
+    position: absolute;
+    top: 175px;
+    left: 175px;
+    animation: a 16s infinite;
+}
+
+#p4 {
+    height: 28px;
+    width: 28px;
+    background-image: url("mars.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 160px;
+}
+
+/* Jupiter */
+
+#G {
+    height: 440px;
+    width: 440px;
+    border: 1px solid;
+    border-radius: 50%;
+    position: absolute;
+    top: 130px;
+    left: 130px;
+    animation: a 22s  infinite;
+}
+
+#p5 {
     height: 45px;
-    background: red;
-    top: 350px;
-    left: 250px;
+    width: 45px;
+    background-image: url("images.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 198px;
 }
 
+/* Saturn */
 
-
-.jupiter {
-    width: 65px;
-    height: 65px;
-    background: brown;
-    top: 100px;
-    left: 650px;
+#H {
+    height: 530px;
+    width: 530px;
+    border: 1px solid white;
+    border-radius: 50%;
+    position: absolute;
+    top: 85px;
+    left: 85px;
+    animation: a 28s  infinite;
 }
 
-
-.saturn {
-    width: 60px;
-    height: 60px;
-    background: goldenrod;
-    top: 350px;
-    left: 100px;
+#p6 {
+    height: 42px;
+    width: 42px;
+    background-image: url("saturn.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 244px;
 }
 
+/* Uranus */
 
-.uranus {
-    width: 55px;
-    height: 55px;
-    background: skyblue;
-    top: 250px;
-    left: 720px;
+#I {
+    height: 620px;
+    width: 620px;
+    border: 1px solid white;
+    border-radius: 50%;
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    animation: a 35s  infinite;
 }
 
-
-.neptune {
-    width: 55px;
-    height: 55px;
-    background: darkblue;
-    top: 450px;
-    left: 100px;
+#p7 {
+    height: 35px;
+    width: 35px;
+    background-image: url("uranus.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 293px;
 }
 
+/* Neptune */
 
-@keyframes earth {
-    from {
+#J {
+    height: 690px;
+    width: 690px;
+    border: 1px solid white;
+    border-radius: 50%;
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    animation: a 42s  infinite;
+}
+
+#p8 {
+    height: 35px;
+    width: 35px;
+    background-image: url("neptune.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 328px;
+}
+
+/* Planet revolution */
+
+@keyframes a {
+    0% {
         transform: rotate(0deg);
     }
 
-    to {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Earth rotation */
+
+@keyframes b {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Moon revolution */
+
+@keyframes c {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
         transform: rotate(360deg);
     }
 }
