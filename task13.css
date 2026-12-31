@@ -49,7 +49,6 @@ body {
     left: 80px;
 }
 
-/* Venus */
 
 #D {
     height: 190px;
@@ -73,8 +72,6 @@ body {
     top: 0;
     left: 130px;
 }
-
-/* Earth */
 
 #E {
     height: 270px;
@@ -102,7 +99,6 @@ body {
 
 
 
-/* Moon */
 
 #moon-orbit {
     height: 48px;
@@ -148,7 +144,6 @@ body {
     left: 230px;
 }
 
-/* Jupiter */
 
 #G {
     height: 440px;
@@ -173,7 +168,6 @@ body {
     left: 300px;
 }
 
-/* Saturn */
 
 #H {
     height: 530px;
@@ -256,7 +250,7 @@ body {
     }
 }
 
-/* Earth rotation */
+
 
 @keyframes earthr {
     0% {
@@ -279,7 +273,6 @@ body {
     }
 }
 
-/* Moon revolution */
 
 @keyframes c {
     0% {
