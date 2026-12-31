@@ -1,59 +1,106 @@
-body {
-    background-image:linear-gradient(rgb(152, 237, 170),#f7f9bf,rgb(176, 246, 191));
-    font-family: Arial;
-}
-h1 {
-    text-align: center;
-    margin-top: 40px;
-    color: darkgreen;
-}
-.parent {
-    width: 90%;
-    margin: 50px auto;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 15px;
-}
-.card {
-    width: 400px;
-    height: 200px;
-    background-color: #e8f7ec;
-    border-radius: 5px;
-    padding: 10px;
-    box-sizing: border-box;
-    transition: 0.5s;
-}
-.card h3 {
-    font-size: 30px;
-}
-.card p {
-    font-size: 20px;
+*{
+    margin-top : 0px;
 }
 
-#card1:hover {
-    box-shadow: 5px 5px 15px gray;
+.sam{
+    height: 750px;
+    width: 100%;
+     background-image: linear-gradient(135deg,
+    rgb(5, 79, 140) ,rgb(85, 155, 181),
+    rgb(109, 196, 246), 
+    rgb(177, 222, 251));
+} 
+
+#title{
+  font-family: "Rubik Spray Paint", system-ui;
+  font-weight: 400;
+  font-style: bold;
+  font-family: "Luckiest Guy", cursive;
+  font-weight: 400;
+  font-style: bold;
+  display: flex;
+  justify-content: center;
+}
+
+.box {
+    margin-left : 70px;
+    margin-top: 50px;
+    height : 150px;
+    width : 300px;
+    border: 5px solid white;
+    border-radius: 40px;
+    display : flex;
+    justify-content: space-between;
+    justify-content: center;
+    display: inline-block;
+    background-color:rgba(224, 254, 151, 0.833);
+    text-align: center;
+    color : white;
+}
+
+#card1:hover{
+    box-shadow: 1px 6px 5px black;
 }
 
 #card2:hover {
-    transform: translateY(-10px);
+    transform : translateY(-20px);
 }
 
 #card3:hover {
-    transform: rotate(5deg);
+    transform : rotate(75deg);
 }
 
 #card4:hover {
-    transform: scale(0.9);
+     transform: scale(2);
+   
 }
-
 
 #card5:hover {
-    transform: scale(1.1);
+    transform: scale(0.5);
 }
 
+#card6:hover  {
+    animation: pulse infinite 1s ;
+}
 
-#card6:hover {
-    transform: scale(1.1);
-    box-shadow: 5px 5px 15px gray;
+#card7:hover {
+    transform: skewy(30deg);
+}
+
+#card8:hover {
+    transform : translateX(-30px);
+    transform: scale(1.2);
+}
+
+#card9:hover {
+    animation: rotate 1s infinite;
+}
+
+@keyframes rotate {
+    0% { 
+        transform: rotate(0deg);
+     }
+     25%
+     {
+        transform: rotate(90deg) scale(1.2);
+     }
+    50% { 
+        transform: rotate(180deg) scale(1.2); 
+    }
+    75%
+    {
+     transform: rotate(270deg) scale(1.2); 
+    }
+    100% { 
+        transform: rotate(360deg); 
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1.5);
+    }
+    100% {
+        transform: scale(1);
+    }
 }

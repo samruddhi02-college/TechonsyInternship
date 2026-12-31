@@ -1,0 +1,245 @@
+body
+{
+    background-color: rgba(230, 230, 230, 0.678);
+}
+.parent
+{
+    height:90vh;
+    width:90%;
+    border :2px solid rgb(248, 248, 248);
+    margin-top:20px;
+    margin-left:50px;
+    border-radius:20px;
+     font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 250;
+  font-style: normal;
+}
+#navig
+{
+ height:10vh;
+ width:100%;
+ border:none;
+ background-color: rgb(37, 75, 229);
+ border-top-left-radius: 20px;
+ border-top-right-radius: 20px;
+ display:flex;
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ font-size:15px;
+justify-content: space-between;
+color:white;
+
+}
+ul {
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width : 40%;
+    justify-content : space-around;
+    display: flex;
+    list-style: none;
+}
+#d1
+{
+    height:30vh;
+    width:100%;
+    border:none;
+    align-items:center;
+    justify-content: center;
+    text-align:center;
+    line-height: 50px;
+}
+p{
+    font-size:20px;
+    word-spacing:10px;
+}
+.parent2
+{
+    height:30vh;
+    width:100%;
+    border:none;
+    display: flex;
+    align-items: center;
+}
+#d2
+{
+    height:30vh;
+    width:30vw;
+    background-color: rgba(153, 230, 245, 0.918);
+    margin:2%;
+}
+#d3
+{
+    height:30vh;
+    width:30vw;
+   background-color: rgba(223, 179, 255, 0.918);
+    margin:2%;
+}
+#d4
+{
+   height:30vh;
+    width:30vw;
+    background-color: rgba(250, 199, 252, 0.918);
+    margin:2%;
+}
+.b{
+    border:none;
+ border-radius: 20px;
+  text-align:center;
+    line-height: 50px;
+}
+#d5
+{
+    margin-top:70px;
+     text-align:center;
+    line-height: 50px;
+     background-color: rgb(37, 75, 229);
+     height:7vh;
+      border-bottom-left-radius: 20px;
+ border-bottom-right-radius: 20px;
+ color: white;
+}
+.h1{
+    color:rgb(137, 88, 229);
+}
+@media screen and (max-width: 1024px)
+{
+    .parent
+    {
+        width:95%;
+        height:auto;
+        margin:20px auto;
+    }
+
+    #navig
+    {
+        width:100%;
+        height:auto;
+        min-height:10vh;
+        flex-wrap:wrap;
+        align-items:center;
+        padding:10px;
+        box-sizing:border-box;
+    }
+
+    ul
+    {
+        width:60%;
+        font-size:17px;
+        padding:0;
+    }
+
+    #d1
+    {
+        height:auto;
+        padding:20px 10px;
+        line-height:40px;
+    }
+
+    .parent2
+    {
+        height:auto;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    #d2, #d3, #d4
+    {
+        width:40%;
+        height:25vh;
+        margin:2%;
+    }
+
+    #d5
+    {
+        margin-top:40px;
+    }
+}
+@media screen and (max-width:600px)
+{
+    body
+    {
+        margin:0;
+        padding:0;
+    }
+
+    .parent
+    {
+        width:95%;
+        height:auto;
+        margin:10px auto;
+        box-sizing:border-box;
+    }
+
+    #navig
+    {
+        height:auto;
+        flex-direction:column;
+        align-items:center;
+        padding:15px 5px;
+    }
+
+    ul
+    {
+        width:100%;
+        padding:0;
+        margin:10px 0;
+        font-size:14px;
+        justify-content:space-evenly;
+        flex-wrap:wrap;
+        gap:10px;
+    }
+
+    #d1
+    {
+        width:100%;
+        height:auto;
+        padding:20px 10px;
+        box-sizing:border-box;
+        line-height:35px;
+    }
+
+    #d1 h1
+    {
+        font-size:25px;
+    }
+
+    p
+    {
+        font-size:15px;
+        word-spacing:3px;
+        line-height:25px;
+    }
+
+    .parent2
+    {
+        width:100%;
+        height:auto;
+        flex-direction:column;
+        align-items:center;
+    }
+
+    #d2, #d3, #d4
+    {
+        width:85%;
+        height:180px;
+        margin:12px 0;
+    }
+
+    .b
+    {
+        line-height:35px;
+    }
+
+    #d5
+    {
+        height:auto;
+        min-height:7vh;
+        margin-top:30px;
+        padding:10px;
+        box-sizing:border-box;
+        font-size:13px;
+        line-height:25px;
+    }
+}
